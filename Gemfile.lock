@@ -1,24 +1,37 @@
-GIT
-  remote: git@github.com:iamfmjk/etsy.git
-  revision: e7c29cd42f3c0ddc190b7961d83d554576f9ef9a
-  specs:
-    etsy (0.3.3)
-      json (>= 1.5.0)
-      oauth (>= 0.5.5)
-
 PATH
   remote: .
   specs:
     etcsv (0.1.0)
+      etsy
       json
 
 GEM
   remote: https://rubygems.org/
   specs:
+    anonymous_loader (0.1.3)
+      version_gem (~> 1.1, >= 1.1.14)
+    auth-sanitizer (0.2.3)
+      version_gem (~> 1.1, >= 1.1.14)
+    base64 (0.1.2)
     byebug (11.1.3)
+    cgi (0.1.1)
     diff-lcs (1.4.4)
+    etsy (0.3.3)
+      json (>= 1.5.0)
+      oauth (>= 0.5.5)
+    hashie (5.0.0)
     json (2.6.1)
-    oauth (0.5.6)
+    oauth (1.1.6)
+      auth-sanitizer (~> 0.2, >= 0.2.1)
+      base64 (~> 0.1)
+      cgi
+      oauth-tty (~> 1.0, >= 1.0.8)
+      snaky_hash (~> 2.0, >= 2.0.5)
+      version_gem (~> 1.1, >= 1.1.11)
+    oauth-tty (1.0.13)
+      anonymous_loader (~> 0.1, >= 0.1.3)
+      auth-sanitizer (~> 0.2, >= 0.2.3)
+      version_gem (~> 1.1, >= 1.1.14)
     rake (12.3.3)
     rspec (3.10.0)
       rspec-core (~> 3.10.0)
@@ -33,6 +46,10 @@ GEM
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.10.0)
     rspec-support (3.10.2)
+    snaky_hash (2.0.7)
+      hashie (>= 0.1.0, < 6)
+      version_gem (~> 1.1, >= 1.1.14)
+    version_gem (1.1.14)
 
 PLATFORMS
   ruby
@@ -40,7 +57,6 @@ PLATFORMS
 DEPENDENCIES
   byebug
   etcsv!
-  etsy!
   rake (~> 12.0)
   rspec (~> 3.0)
 
